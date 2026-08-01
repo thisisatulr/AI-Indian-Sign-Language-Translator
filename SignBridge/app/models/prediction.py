@@ -9,6 +9,8 @@ class Prediction(Base):
 
     id = Column(Integer, primary_key=True, index=True)
 
+    filename = Column(String, nullable=False)
+
     prediction = Column(String, nullable=False)
 
     confidence = Column(Float, nullable=False)
